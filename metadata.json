@@ -1,0 +1,6 @@
+{
+  "name": "Sunny Highway 3D",
+  "description": "A colorful cartoon 3D endless highway environment built with Three.js featuring dashed lane markings, lush trees, snow-capped mountains, drifting clouds, and a drivable rally car.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
